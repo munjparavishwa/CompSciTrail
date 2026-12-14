@@ -1,0 +1,7 @@
+<button
+    type="{{ type|default:'button' }}"
+    class="btn {{ variant|default:'btn-primary' }}"
+    {% if action %}data-action="{{ action }}"{% endif %}
+>
+    {{ text|default:"Submit" }}
+</button>

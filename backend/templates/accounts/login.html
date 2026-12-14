@@ -1,0 +1,29 @@
+{% extends 'base.html' %}
+
+{% block title %}Login - CompSciTrail{% endblock %}
+
+{% block content %}
+
+<section class="component-section">
+
+    <h2>Login</h2>
+
+    <form method="post">
+
+        {% csrf_token %}
+
+        {{ form.non_field_errors }}
+
+        {% include 'common/input.html' with label="Username" name="username" required=True %}
+
+        {% include 'common/input.html' with label="Password" name="password" type="password" required=True %}
+
+        <input type="hidden" name="next" value="{{ next }}">
+
+        {% include 'common/button.html' with text="Login" type="submit" %}
+
+    </form>
+
+</section>
+
+{% endblock %}
