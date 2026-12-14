@@ -1,0 +1,45 @@
+{% extends 'base.html' %}
+
+{% block title %}Home - CompSciTrail{% endblock %}
+
+{% block content %}
+
+<section class="hero">
+
+    <h1>Welcome to CompSciTrail</h1>
+
+    <h2>Computing Science Toolkit</h2>
+
+    <p>Explore, Learn and Develop Your Computing Skills.</p>
+
+</section>
+
+<section class="component-section">
+
+    <h2>Button Component</h2>
+
+    {% include 'common/button.html' with text="Open Dialog" action="open-dialog" %}
+
+</section>
+
+<section class="component-section">
+
+    <h2>Input Component</h2>
+
+    {% include 'common/input.html' with label="Full Name" name="fullname" placeholder="Enter your name" %}
+
+    {% include 'common/input.html' with label="Email Address" name="email" type="email" placeholder="Enter your email" %}
+
+</section>
+
+<section class="component-section">
+
+    <h2>Table Component</h2>
+
+    {% include 'common/table.html' with headers=headers rows=rows %}
+
+</section>
+
+{% include 'common/dialog.html' with dialog_id="demoDialog" title="Welcome to CompSciTrail" message="This is a reusable dialog component." %}
+
+{% endblock %}

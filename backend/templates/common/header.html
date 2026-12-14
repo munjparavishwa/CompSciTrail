@@ -1,0 +1,27 @@
+<header class="header">
+
+    <nav class="navbar">
+
+        <a href="{% url 'public_site:home' %}" class="logo">
+            CompSciTrail
+        </a>
+
+        <div class="nav-links">
+
+            <a href="{% url 'public_site:home' %}">
+                Home
+            </a>
+
+            <a href="{% url 'accounts:dashboard' %}">
+                User Panel
+            </a>
+
+            <a href="{% url 'web_admin:dashboard' %}">
+                Web Admin
+            </a>
+
+        </div>
+
+    </nav>
+
+</header>
